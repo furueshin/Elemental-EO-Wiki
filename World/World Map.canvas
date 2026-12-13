@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"type":"group","id":"n3","x":-2050,"y":-1100,"width":1300,"height":802,"color":"3","label":"Desert & Canyon (north-west)"},
+		{"type":"group","id":"n12","x":-2050,"y":420,"width":1300,"height":802,"color":"4","label":"Village area (west / south-west)"},
+		{"type":"group","id":"n18","x":710,"y":420,"width":1300,"height":802,"color":"2","label":"Forest & farm (south-east / east)"},
+		{"type":"group","id":"n9","x":710,"y":-1100,"width":660,"height":496,"color":"5","label":"High ground (north-east)"},
+		{"type":"text","text":"# World Map\n**Map update 1 · Dec 10, 2026**\nAbout 2000 × 2000 studs. North is up.\nDetails: [[Map]] · Changes: [[Map Update 1]]","id":"n0","x":-650,"y":-560,"width":1300,"height":190,"color":"6"},
+		{"type":"file","file":"Attachments/Map/Canyon from above.jpg","id":"n4","x":-2030,"y":-1060,"width":619,"height":286},
+		{"type":"file","file":"Attachments/Map/Canyon town plaza.jpg","id":"n5","x":-1390,"y":-1060,"width":619,"height":286},
+		{"type":"file","file":"Attachments/Map/Canyon gate.jpg","id":"n6","x":-2030,"y":-754,"width":619,"height":286},
+		{"type":"file","file":"Attachments/Map/Cliff temple.jpg","id":"n7","x":-1390,"y":-754,"width":619,"height":286},
+		{"type":"text","text":"**Ordinary desert** (east): sand temple, mesas, oasis, caravan.\n**Canyon** (west): red rock pass, adobe gate, pueblo town with roof ladders, stairs to the rim, rope bridge, cliff temple. [[Map#The canyon]]","id":"n8","x":-2030,"y":-448,"width":1260,"height":130},
+		{"type":"file","file":"Attachments/Map/Overview.jpg","id":"n1","x":-650,"y":-340,"width":1299,"height":600},
+		{"type":"text","text":"Compass: **N** = top (−Z) · desert NW · high ground NE · village SW · forest SE.\n*(Overview taken before the canyon was added: see the NW group.)*","id":"n2","x":-650,"y":280,"width":1300,"height":90},
+		{"type":"file","file":"Attachments/Map/High ground.jpg","id":"n10","x":730,"y":-1060,"width":619,"height":286},
+		{"type":"text","text":"Plateaus with ramps, steps, pillar jumps and rope bridges. Peak about 56 studs up. Highland camp on the big plateau.","id":"n11","x":730,"y":-754,"width":620,"height":130},
+		{"type":"file","file":"Attachments/Map/Village.jpg","id":"n13","x":-2030,"y":460,"width":619,"height":286},
+		{"type":"file","file":"Attachments/Map/Village before update.jpg","id":"n14","x":-1390,"y":460,"width":619,"height":286},
+		{"type":"file","file":"Attachments/Map/Fort.jpg","id":"n15","x":-2030,"y":766,"width":619,"height":286},
+		{"type":"file","file":"Attachments/Map/Lake dock.jpg","id":"n16","x":-1390,"y":766,"width":619,"height":286},
+		{"type":"text","text":"Walled village ([[Safe Zone]], spawn), stone fort (west), lake with pier and fishing huts (south), open meadows. Second picture: the village before the update.","id":"n17","x":-2030,"y":1072,"width":1260,"height":130},
+		{"type":"file","file":"Attachments/Map/Orchard and hamlet.jpg","id":"n19","x":730,"y":460,"width":619,"height":286},
+		{"type":"file","file":"Attachments/Map/Ruined chapel.jpg","id":"n20","x":1370,"y":460,"width":619,"height":286},
+		{"type":"file","file":"Attachments/Map/Farm.jpg","id":"n21","x":730,"y":766,"width":619,"height":286},
+		{"type":"text","text":"Dense forest out to the south and east edges with clearings: orchard, hamlet, ruined chapel, woodcutter's camp. Farm with windmill to the east.","id":"n22","x":730,"y":1072,"width":1260,"height":130}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"n1","fromSide":"left","toNode":"n3","toSide":"right"},
+		{"id":"e1","fromNode":"n1","fromSide":"right","toNode":"n9","toSide":"left"},
+		{"id":"e2","fromNode":"n1","fromSide":"left","toNode":"n12","toSide":"right"},
+		{"id":"e3","fromNode":"n1","fromSide":"right","toNode":"n18","toSide":"left"}
+	]
+}
